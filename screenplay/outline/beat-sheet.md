@@ -1,26 +1,43 @@
-# Beat Sheet
+# Outline: the Fifteen Anchors
 
-Page targets assume a ~110-page script. Adjust proportionally.
+Source: `bible.md` §8 (anchors) and §9 (chain reaction). **Page ceiling: 120.**
+Everything else is connective tissue. A connective scene only exists if it pushes the next anchor closer.
+Page targets are working estimates set at setup, not locked.
 
-## Act One (pp. 1–25)
-1. **Opening Image** (p. 1): a snapshot of the world and hero before the change.
-2. **Theme Stated** (p. 5): someone says what the story is really about.
-3. **Setup** (pp. 1–10): hero's life, flaws, what's missing; plant payoffs.
-4. **Catalyst** (p. 12): the event that disrupts everything.
-5. **Debate** (pp. 12–25): should the hero act? What's the cost?
+## ACT I (pp. 1–30)
+| # | Anchor | Job | Est. pp |
+|---|---|---|---|
+| 1 | The Bridge | Batman gives up the clean escape; report says he lost control. Sets the habit Edward bets on. | 1–6 |
+| 2 | The Memorial | Gordon applauded; the gray suit watching his hands. | 6–9 |
+| 3 | The Board | Bruce doesn't come; "They're voting on Applied Sciences." The date Edward later matches. | ~10 |
+| 4 | The Hire | Penguin hires Edward. "Why did he stop?" | ~13 |
+| 5 | GCN | Edward predicts his own rejection; O'Hara rejects him on camera. | ~18 |
+| 6 | The Docks | Batman goes back for the worker; three monkeys and green ink. | ~23 |
+| 7 | The Rented Room | "I left it open." Knowing isn't acting. | ~28 |
 
-## Act Two A (pp. 25–55)
-6. **Break into Two** (p. 25): the hero chooses and enters the new world.
-7. **B Story** (p. 30): the relationship that carries the theme.
-8. **Fun and Games** (pp. 30–55): the premise delivered; set pieces.
-9. **Midpoint** (p. 55): false victory or false defeat; stakes rise.
+## ACT II (pp. 30–85)
+| # | Anchor | Job | Est. pp |
+|---|---|---|---|
+| 8 | The Photographs | **Midpoint.** Gordon removed rather than speak; Daniel's five hundred convictions. | ~55 |
+| 9 | The Signal Trap | Batman vs. the GCPD; protects the officers sent to kill him; one dies. | ~62–70 |
+| 10 | Eleven Minutes | The blackmail: admit I was right, or I give them Bruce Wayne. | ~75 |
+| 11 | The Envelope | Alfred confesses he burned Rachel's letter. Low point. | ~82 |
 
-## Act Two B (pp. 55–85)
-10. **Bad Guys Close In** (pp. 55–75): external pressure and internal doubt grow.
-11. **All Is Lost** (p. 75): the lowest point; something or someone dies.
-12. **Dark Night of the Soul** (pp. 75–85): the hero confronts the flaw.
+## ACT III (pp. 85–120)
+| # | Anchor | Job | Est. pp |
+|---|---|---|---|
+| 12 | The Ledger | O'Hara killed by Penguin's men; Batman finds the ledger. | ~88 |
+| 13 | The Fourth Monkey | "Who decided the difference?" The bet. | ~95 |
+| 14 | The Hearing | Gordon tells the truth; Batman lets him. A choice, not a fight. | ~100–110 |
+| 15 | The Signal | Gordon reinstated; Bruce forgives Alfred, enters the manor; signal on. | ~115–120 |
 
-## Act Three (pp. 85–110)
-13. **Break into Three** (p. 85): the lesson clicks; a new plan.
-14. **Finale** (pp. 85–108): the plan executed; A and B stories merge.
-15. **Final Image** (p. 110): mirror of the opening image, showing the change.
+## The prediction ladder (Nashton's arc)
+- Act I: he **reads** people.
+- Act II: he **rigs** conditions so predictions come true.
+- Act III: he bets everything on the one prediction he **can't rig**, and misses.
+
+## The three references to the monkeys
+1. See No Evil: Garcia's on-camera dodge (Act II).
+2. Speak No Evil: Gordon's removal (Act II).
+3. Hear No Evil: the Signal Trap / O'Hara (Act II).
+Then Do No Evil, the fourth, at Anchor 13.

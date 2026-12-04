@@ -14,4 +14,7 @@
 - One page ≈ one minute of screen time.
 
 ## Project rules
-<!-- Add your own: tone words, banned clichés, recurring motifs, POV rules. -->
+The film's writing rules are locked in `bible.md` §3 (standing alone), §5 (Nashton's lock and grammar) and §11 (craft and dialogue). Summary in `CLAUDE.md`.
+
+- Sluglines in this project use em dashes: `EXT. GRAND STREET BRIDGE — CONTINUOUS`.
+- Prefix an all-caps insert with `!` so Fountain reads it as action, e.g. `!CHYRON: ...`.
