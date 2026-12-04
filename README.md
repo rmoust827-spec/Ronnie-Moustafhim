@@ -19,3 +19,8 @@ Not financial advice. Paper trading is the default, and nothing places an order
 without an explicit yes. See the upstream README for the full workflow.
 
 To update: re-copy `trader-*/` from a fresh clone of the upstream repo.
+
+## Screenplay
+
+`screenplay/` holds a feature screenplay project, *The Dark Knight Returns*
+(working title), in Fountain format. Start with `screenplay/README.md`.
