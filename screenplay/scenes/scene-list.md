@@ -21,7 +21,7 @@ Keep in sync with the script.
 | 14 | I | O'Hara turns him down on camera; ordinary Gothamite sides with Edward | 5 | — | |
 | 15 | I | The Docks | 6 | D | `scenes/drafts/06-the-docks.fountain`; add monkeys + green ink |
 | 16 | I/II | The Draughtsman (Alfred/Bruce with the letters) | — | ✓ | `scenes/drafts/the-draughtsman.fountain` |
-| 17 | I | The Rented Room | 7 | — | Lines in `notes/lines.md` |
+| 17 | I | The Rented Room | 7 | D | `scenes/drafts/07-the-rented-room.fountain` |
 | 18 | II | Predictions land: Garcia dodges on camera (See No Evil) | — | — | |
 | 19 | II | Edward learns Batman didn't kill the five; stops working for Penguin | — | — | Show as consequence, never research |
 | 20 | II | Allen finds a contradiction (one line in a Gordon scene) | — | — | |
